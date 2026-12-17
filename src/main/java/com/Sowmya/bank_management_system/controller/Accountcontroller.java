@@ -18,12 +18,12 @@ public class Accountcontroller {
 
     private final AccountService accountService;
 
-//    @PostMapping
-//    public ResponseEntity<AccountResponseDto> createAccount(
-//            @RequestBody @Valid AccountRequestDto requestDto) {
-//
-//        return accountService.createAccount(requestDto);
-//    }
+    @PostMapping
+    public ResponseEntity<AccountResponseDto> createAccount(
+            @RequestBody @Valid AccountRequestDto requestDto) {
+
+        return accountService.createAccount(requestDto);
+    }
 
     @GetMapping("/{id}")
     public ResponseEntity<AccountResponseDto> findById(
